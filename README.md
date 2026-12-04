@@ -13,9 +13,9 @@ Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Power Query*
 - **10 pelanggan teratas yang menerima kiriman pesawat pada tahun 2025:** Maskapai IndiGo yang berasal dari kawasan Asia Pacific, tepatnya India, menerima 55 unit pesawat.
 
 ## Tools & Features Used
-- **Power Query:** Menggabungkan dan membersihkan data tahunan (`2023`–`2025`) secara otomatis.
-- **Pivot Table & Slicer:** Agregasi berdasarkan kabupaten/kota dan predikat akreditasi.
-- **Data Visualization:** Bar chart perbandingan peringkat daerah dan donut chart komposisi jenis perpustakaan.
+- **Power Query:** Membersihkan dan mentransformasi dataset pengiriman pesawat Airbus tahun 2025 secara otomatis.
+- **DAX (Data Analysis Expressions):** Membuat *measures* untuk menghitung total pesawat *Single Aisle* yang dikirim (700), total maskapai penerbangan (168), total pengiriman (773), total pesawat dikirim (793), dan total pesawat *Widebody* (93).
+- **Data Visualization (Power BI):** *Scorecards* untuk *measures* yang telah dibuat dengan DAX, *pie chart* melihat perbandingan proporsi antara pesawat *Single Aisle* dengan *Widebody*, *donut chart* distribusi kawasan yang menerima pengiriman pesawat, *line chart* untuk melihat *trend* pengiriman pesawat bulanan sepanjang tahun 2025, serta *bar/column chart* untuk mengetahui model pesawat dengan jumlah pengiriman terbanyak serta daftar pelanggan teratas.
 
 ## Repository Structure
 - `airbus-commercial-2025.xlsx` — Data mentah orders and deliveries pesawat Airbus pada tahun 2025.

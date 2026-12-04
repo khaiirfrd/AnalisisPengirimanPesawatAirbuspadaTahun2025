@@ -1,4 +1,4 @@
-# Analisis-Pengiriman-Pesawat-Aribus-pada-Tahun-2025
+# Analisis-Pengiriman-Pesawat-Airbus-pada-Tahun-2025
 
 Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Power Query**, **DAX**, dan **Power BI** dari data pengiriman pesawat Airbus pada tahun 2025.
 
